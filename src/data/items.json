@@ -1,0 +1,7 @@
+[
+  { "id":"i1", "name":"Gyógyital", "description":"Kis mennyiségű HP visszaállítása.", "image":"https://picsum.photos/seed/i1/64/64" },
+  { "id":"i2", "name":"Erősítő", "description":"Temporális támadásnövelés.", "image":"https://picsum.photos/seed/i2/64/64" },
+  { "id":"i3", "name":"Tojás", "description":"Pal breeding anyaga.", "image":"https://picsum.photos/seed/i3/64/64" },
+  { "id":"i4", "name":"Húskonzerve", "description":"Általános táplálékforrás.", "image":"https://picsum.photos/seed/i4/64/64" },
+  { "id":"i5", "name":"Kődarab", "description":"Craft anyag.", "image":"https://picsum.photos/seed/i5/64/64" }
+]

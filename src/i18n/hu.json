@@ -1,0 +1,13 @@
+{
+  "title": "Palworld Kompendium (offline)",
+  "searchPlaceholder": "Keresés palokra...",
+  "controls": {
+    "breeding": "Tenyésztés kalkulátor",
+    "parentA": "Szülő A",
+    "parentB": "Szülő B",
+    "run": "Számol",
+    "offspringResult": "Lehetséges utód"
+  },
+  "items": "Itemek",
+  "stats": "Statok"
+}

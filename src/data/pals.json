@@ -1,0 +1,47 @@
+[
+  {
+    "id": "p1",
+    "name": "Fenypal",
+    "description": "Nyugodt, erdei pal. Jó táplálékforrás és gyakori találat.",
+    "type": "Earth",
+    "habitat": "Forest",
+    "stats": { "hp": 50, "atk": 12, "def": 10 },
+    "image": "https://picsum.photos/seed/p1/200/200"
+  },
+  {
+    "id": "p2",
+    "name": "Tűzvér",
+    "description": "Tűz alapú pal, erős támadó.",
+    "type": "Fire",
+    "habitat": "Volcano",
+    "stats": { "hp": 40, "atk": 18, "def": 8 },
+    "image": "https://picsum.photos/seed/p2/200/200"
+  },
+  {
+    "id": "p3",
+    "name": "Vízcsepp",
+    "description": "Vízalapú, kiegyensúlyozott statokkal.",
+    "type": "Water",
+    "habitat": "Lake",
+    "stats": { "hp": 55, "atk": 10, "def": 12 },
+    "image": "https://picsum.photos/seed/p3/200/200"
+  },
+  {
+    "id": "p4",
+    "name": "Szélvándor",
+    "description": "Gyors, de törékeny.",
+    "type": "Air",
+    "habitat": "Sky",
+    "stats": { "hp": 35, "atk": 14, "def": 6 },
+    "image": "https://picsum.photos/seed/p4/200/200"
+  },
+  {
+    "id": "p5",
+    "name": "Kőmorzsa",
+    "description": "Masszív védelmi értékekkel rendelkező pal.",
+    "type": "Rock",
+    "habitat": "Cave",
+    "stats": { "hp": 70, "atk": 8, "def": 20 },
+    "image": "https://picsum.photos/seed/p5/200/200"
+  }
+]
